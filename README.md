@@ -1,6 +1,5 @@
 ```text
-florian@Florians-MacBook-Air ~ % macfetch
-florian@Florians-MacBook-Air.local
+florian@github-readme.local
 ----------------------------------
 OS: macOS | FreeBSD | Linux (Arch)
 Host: Schüler (Germany)
@@ -12,6 +11,4 @@ Editor: VS Code & Vim
 Preferences: Pointers, Memory Control, Hardware Layout
 Terminal: ghostty
 CPU: Apple M-Series & x86_64
-
-florian@Florians-MacBook-Air ~ %
 ```
